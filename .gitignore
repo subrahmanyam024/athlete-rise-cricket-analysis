@@ -1,0 +1,17 @@
+# Virtual environment
+cricket_env/
+venv/
+env/
+
+# Python compiled files
+*.pyc
+__pycache__/
+
+# OS generated files
+.DS_Store
+
+# Editor files
+*.swp
+
+# Streamlit cache
+*.cache

@@ -1,0 +1,38 @@
+{
+    "footwork": {
+        "score": 7,
+        "feedback": [
+            "Good foot direction"
+        ]
+    },
+    "head_position": {
+        "score": 7,
+        "feedback": [
+            "Head well-aligned"
+        ]
+    },
+    "swing_control": {
+        "score": 3,
+        "feedback": [
+            "Control elbow angle"
+        ]
+    },
+    "balance": {
+        "score": 5,
+        "feedback": [
+            "Maintain upright spine"
+        ]
+    },
+    "follow_through": {
+        "score": 3,
+        "feedback": [
+            "Extend follow-through"
+        ]
+    },
+    "bat_technique": {
+        "score": 2,
+        "feedback": [
+            "Adjust bat angle at contact"
+        ]
+    }
+}
